@@ -62,6 +62,9 @@ export const fetchOrderContextStep = createStep(
             "billing_address.*",
             "shipping_address.*",
             "items.*",
+            "items.variant.metadata",
+            "items.product.hs_code",
+            "items.variant.product.hs_code",
             "fulfillments.*",
             "fulfillments.items.*",
             "fulfillments.labels.*",
@@ -112,6 +115,12 @@ export const fetchOrderContextStep = createStep(
           variant_title: item.variant_title ?? null,
           sku: item.variant_sku ?? item.sku ?? null,
           barcode: item.variant_barcode ?? item.barcode ?? null,
+          hs_code:
+            (item.variant?.metadata?.hs_code as string | undefined) ??
+            (item.metadata?.hs_code as string | undefined) ??
+            item.product?.hs_code ??
+            item.variant?.product?.hs_code ??
+            null,
           quantity: qty,
           unit_price: unitPrice,
           subtotal,
