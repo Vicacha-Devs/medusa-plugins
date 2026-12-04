@@ -119,6 +119,7 @@ export async function renderHandlebarsPdf(
       ...item,
       index: idx + 1,
       sku: item.sku || "-",
+      hs_code: item.hs_code || "",
       unit_price_formatted: formatCurrency(
         unitPrice,
         context.order.currency_code,
