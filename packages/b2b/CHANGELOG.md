@@ -1,5 +1,11 @@
 # @vicacha-devs/medusa-plugin-b2b
 
+## 0.1.2
+
+### Patch Changes
+
+- Fix `prepublishOnly` to run the full build (including `tsc-alias --resolve-full-paths`) so published output has `.js` extensions and loads under Node ESM.
+
 ## 0.1.1
 
 ### Patch Changes
