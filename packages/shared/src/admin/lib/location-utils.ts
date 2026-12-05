@@ -1,4 +1,4 @@
-import { COUNTRIES } from "@vicacha-devs/medusa-shared-admin/admin/data/countries"
+import { COUNTRIES } from "../data/countries"
 
 export const COUNTRY_BY_ISO2: ReadonlyMap<string, string> = new Map(
   COUNTRIES.map((c) => [c.iso_2, c.display_name])
