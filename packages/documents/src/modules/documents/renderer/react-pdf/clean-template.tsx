@@ -396,6 +396,9 @@ export const CleanTemplate: React.FC<ReactPdfTemplateProps> = ({
               {item.variant_title ? (
                 <Text style={styles.tdSubText}>{item.variant_title}</Text>
               ) : null}
+              {item.hs_code ? (
+                <Text style={styles.tdSubText}>HS: {item.hs_code}</Text>
+              ) : null}
             </View>
             {sections.show_sku !== false ? (
               <View style={styles.colSku}>
