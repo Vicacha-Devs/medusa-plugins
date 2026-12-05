@@ -52,7 +52,7 @@
     "publish:local": "medusa plugin:publish",
     "dev": "medusa plugin:develop",
     "lint": "medusa lint",
-    "prepublishOnly": "medusa plugin:build",
+    "prepublishOnly": "pnpm build",
     "typecheck": "tsc --noEmit",
     "test": "node --import ../plugin-testing/register-ts-resolver.mjs --import ../plugin-testing/register-js-extension.mjs --test src/__tests__/*.spec.ts",
     "test:integration:http": "TEST_TYPE=integration:http NODE_OPTIONS=--experimental-vm-modules jest --silent=false --runInBand --forceExit",
