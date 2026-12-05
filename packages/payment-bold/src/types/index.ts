@@ -4,7 +4,7 @@ import {
   BOLD_PAYMENT_METHOD_QR_FORMAT,
   BOLD_PAYMENT_METHOD_TYPE,
 } from "./constants"
-import { BoldApiClient } from "@payment-bold/sdk/client"
+import { BoldApiClient } from "../sdk/client"
 
 // export { BOLD_PLUGIN_PROVIDERS } from "./constants"
 export { EBoldPaymentProvider } from "./enums"

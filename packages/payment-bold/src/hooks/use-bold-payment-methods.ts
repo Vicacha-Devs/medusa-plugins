@@ -5,7 +5,7 @@ import { boldQueryKeys } from "../sdk/query-keys"
 import {
   BoldIntegrationAPIPaymentMethod,
   BoldPaymentLinkPaymentMethodLimits,
-} from "@payment-bold/types"
+} from "../types"
 
 export const useBoldIntegrationApiPaymentMethods = (
   options?: Omit<
