@@ -213,6 +213,7 @@ export interface OrderLineItemSnapshot {
   variant_title?: string | null
   sku?: string | null
   barcode?: string | null
+  hs_code?: string | null
   quantity: number
   unit_price: number
   subtotal: number
