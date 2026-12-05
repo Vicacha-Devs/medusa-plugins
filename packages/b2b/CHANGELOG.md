@@ -5,7 +5,6 @@
 ### Patch Changes
 
 - 2ef0d63: Add `repository` metadata (required for npm provenance) and ship the first release published with git tags and GitHub Releases.
-- Fix `prepublishOnly` to run the full build (including `tsc-alias --resolve-full-paths`) so published output has `.js` extensions and loads under Node ESM.
 
 ## 0.1.1
 
