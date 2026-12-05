@@ -3,7 +3,7 @@ import {
   ContainerRegistrationKeys,
   MedusaError,
 } from "@medusajs/framework/utils"
-import { BoldBaseOptions } from "@payment-bold/types"
+import { BoldBaseOptions } from "../types"
 
 interface ModulesOptionsConfigWithBoldProvider {
   options: {
