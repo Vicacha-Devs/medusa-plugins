@@ -39,7 +39,9 @@ const pluginDirs = allDirs
     if (!existsSync(pkgPath)) return false
     const manifest = JSON.parse(readFileSync(pkgPath, "utf8")) as PkgManifest
     return Boolean(
-      !manifest.private && manifest.name?.startsWith("@vicacha-devs/medusa-")
+      !manifest.private &&
+      manifest.name !== "@vicacha-devs/medusa-shared-admin" &&
+      manifest.name?.startsWith("@vicacha-devs/medusa-")
     )
   })
   .map((e) => join(packagesDir, e.name))

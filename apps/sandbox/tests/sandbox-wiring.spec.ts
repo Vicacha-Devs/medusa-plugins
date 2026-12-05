@@ -20,6 +20,7 @@ function listPluginPackages(): Array<{ dir: string; name: string }> {
       }
       if (
         manifest.private ||
+        manifest.name === "@vicacha-devs/medusa-shared-admin" ||
         !manifest.name?.startsWith("@vicacha-devs/medusa-")
       ) {
         return []

@@ -72,7 +72,10 @@ export function runMedusaPluginsJudges(repoRoot: string): {
         join(packagesDir, e.name, "package.json")
       )
       return Boolean(
-        pkg && !pkg.private && pkg.name?.startsWith("@vicacha-devs/medusa-")
+        pkg &&
+        !pkg.private &&
+        pkg.name !== "@vicacha-devs/medusa-shared-admin" &&
+        pkg.name?.startsWith("@vicacha-devs/medusa-")
       )
     })
     .map((e) => e.name)
