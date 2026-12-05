@@ -1,5 +1,11 @@
 # @vicacha-devs/medusa-plugin-product-extensions
 
+## 0.1.3
+
+### Patch Changes
+
+- 1c29c39: documents: include the HS code on order line items (fetched from variant/product, rendered in the clean react-pdf template and exposed to Handlebars templates). product-extensions: guard against undefined template metadata when merging config-defined templates.
+
 ## 0.1.2
 
 ### Patch Changes
