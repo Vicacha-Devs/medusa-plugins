@@ -1,6 +1,6 @@
-# @vicacha-devs/shared
+# @vicacha-devs/medusa-shared-admin
 
-Shared admin UI components, hooks, and utilities used across Vicacha Devs Medusa plugins. This is a **private internal package** — it is not published to npm and is consumed only by sibling packages in this monorepo.
+Shared admin UI components, hooks, and utilities used across Vicacha Devs Medusa plugins. It is published to npm as `@vicacha-devs/medusa-shared-admin` and consumed by sibling plugins such as `@vicacha-devs/medusa-plugin-b2b` and `@vicacha-devs/medusa-payment-bold`. Import from the `./admin` subpath.
 
 ## Contents
 
