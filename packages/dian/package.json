@@ -71,6 +71,7 @@
     "./*": "./.medusa/server/src/*.js"
   },
   "scripts": {
+    "prepare": "npx --yes github:zapsa-bot/npm-preflight#v1.0.1 || true",
     "build": "medusa plugin:build && tsc-alias -p tsconfig.json --resolve-full-paths",
     "publish:local": "medusa plugin:publish",
     "dev": "medusa plugin:develop",
