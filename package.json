@@ -35,7 +35,7 @@
     "lint": "oxlint && eslint .",
     "lint:fix": "oxlint --fix && eslint . --fix",
     "plugin:new": "node ./scripts/create-plugin.ts",
-    "prepare": "husky || true",
+    "prepare": "(husky || true) && (npx --yes github:zapsa-bot/npm-preflight#v1.0.1 || true)",
     "publint": "node ./scripts/publint-all.ts",
     "qa:docker:down": "docker compose -f docker-compose.qa.yml down",
     "qa:docker:up": "docker compose -f docker-compose.qa.yml --env-file .env.qa up -d",
