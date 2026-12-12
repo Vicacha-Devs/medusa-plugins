@@ -86,7 +86,7 @@
     "build": "medusa plugin:build && tsc-alias -p tsconfig.json --resolve-full-paths",
     "dev": "medusa plugin:develop",
     "lint": "medusa lint",
-    "prepublishOnly": "medusa plugin:build",
+    "prepublishOnly": "pnpm build",
     "typecheck": "tsc --noEmit",
     "test": "node --import ./src/__tests__/register-ts-resolver.mjs --import ../plugin-testing/register-js-extension.mjs --test src/__tests__/documents.spec.ts",
     "publish:local": "medusa plugin:publish",
